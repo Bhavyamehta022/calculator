@@ -1,0 +1,80 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+#box {
+  border: 2px solid black;
+  width: 350px;
+  height: 50%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 0 rgb(96, 55, 55);
+}
+#screen {
+  width: 325px;
+  height: 14%;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 10px;
+}
+#conatiner {
+  display: flex;
+  flex-direction: row;
+}
+#signs-digits {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 270px;
+}
+#signs-digits div {
+  height: 60px;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 20px;
+  margin-top: 0;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+}
+#vertical {
+  display: flex;
+  flex-direction: column;
+  width: 100px;
+}
+#vertical div {
+  flex: 1;
+  height: 60px;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 20px;
+  margin-top: 0;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+}
+#vertical div:last-child {
+  flex: 5;
+}
+#signs-digits div:hover,
+#vertical div:hover {
+  cursor: pointer;
+  background-color: rgb(215, 206, 200);
+}
+#screen input{
+    width: 95%;
+    border: 0px;
+    font-size: 40px;
+    text-align: right;
+    margin: 10px;
+}
